@@ -1,0 +1,14 @@
+// Overrides merged into the built-in theme: larger file tree and tab captions.
+{
+	"rules":
+	[
+		{
+			"class": "sidebar_label",
+			"font.size": 14,
+		},
+		{
+			"class": "tab_label",
+			"font.size": 13,
+		},
+	],
+}
